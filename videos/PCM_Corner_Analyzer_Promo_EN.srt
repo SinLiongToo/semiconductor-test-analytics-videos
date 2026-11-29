@@ -1,0 +1,200 @@
+1
+00:00:04,150 --> 00:00:07,593
+On a corner matrix lot, wafers are skewed on purpose:
+
+2
+00:00:07,612 --> 00:00:10,250
+fast, slow, and everything in between.
+
+3
+00:00:11,106 --> 00:00:15,411
+The question is simple: which process parameters drive wafer-test yield,
+
+4
+00:00:15,431 --> 00:00:16,981
+and where should the fab target sit?
+
+5
+00:00:18,942 --> 00:00:23,667
+The PCM Corner and Sweet Spot Analyzer aligns scribe-line PCM data with
+
+6
+00:00:23,680 --> 00:00:28,517
+wafer-test results, wafer by wafer, across every corner of a matrix lot.
+
+7
+00:00:29,378 --> 00:00:32,746
+In this demo: twenty-five wafers across seven corners,
+
+8
+00:00:32,766 --> 00:00:36,278
+from TT to the extreme SS-minus and FF-plus splits.
+
+9
+00:00:38,246 --> 00:00:41,988
+Only the TT wafers clear the ninety-five percent yield gate,
+
+10
+00:00:42,008 --> 00:00:44,363
+averaging ninety-seven point six percent.
+
+11
+00:00:44,383 --> 00:00:48,613
+Yield falls on both sides: to eighty and a half percent at SS,
+
+12
+00:00:48,634 --> 00:00:50,908
+and sixty-seven percent at SS-minus.
+
+13
+00:00:51,754 --> 00:00:55,634
+Slow corners fail on speed, and fast corners fail on leakage,
+
+14
+00:00:55,654 --> 00:00:58,154
+so a straight-line correlation can almost cancel out.
+
+15
+00:01:00,118 --> 00:01:03,835
+So the engine ranks every PCM parameter with four statistics,
+
+16
+00:01:03,855 --> 00:01:06,860
+linear and rank correlation, a quadratic fit,
+
+17
+00:01:06,880 --> 00:01:09,668
+and corner ANOVA, combined into one impact score.
+
+18
+00:01:10,530 --> 00:01:13,072
+The top driver, PMOS threshold voltage,
+
+19
+00:01:13,092 --> 00:01:15,798
+has a linear R-squared of just zero point one.
+
+20
+00:01:15,818 --> 00:01:19,318
+A quadratic fit explains eighty-eight percent of the yield variation.
+
+21
+00:01:20,174 --> 00:01:24,192
+Strongly correlated parameters are grouped into independent fab knobs,
+
+22
+00:01:24,212 --> 00:01:26,699
+so engineers tune causes, not duplicates.
+
+23
+00:01:28,682 --> 00:01:32,562
+For each driver, a quadratic response surface finds the optimum.
+
+24
+00:01:32,582 --> 00:01:36,124
+Yield peaks at minus zero point four three six volts,
+
+25
+00:01:36,144 --> 00:01:38,494
+with a predicted ninety-six and a half percent.
+
+26
+00:01:39,358 --> 00:01:43,008
+The green band is the full sweet-spot window where yield stays above
+
+27
+00:01:43,020 --> 00:01:46,770
+ninety-five percent, and the darker zone adds a fifteen percent
+
+28
+00:01:46,783 --> 00:01:47,446
+guardband.
+
+29
+00:01:48,306 --> 00:01:51,798
+The math panel shows the equation, the window capability,
+
+30
+00:01:51,818 --> 00:01:55,656
+and the centering verdict: here, already centered at TT nominal.
+
+31
+00:01:57,630 --> 00:02:01,122
+With two knobs, a bivariate surface fits the corner lot with an
+
+32
+00:02:01,142 --> 00:02:05,030
+R-squared of zero point nine seven, and marks the joint sweet spot.
+
+33
+00:02:05,882 --> 00:02:09,524
+Add more targets, such as leakage, PLL frequency,
+
+34
+00:02:09,544 --> 00:02:13,132
+and Vmin, and the tool shades only the region that meets all of them at
+
+35
+00:02:13,144 --> 00:02:15,707
+once: about seven percent of the scanned window.
+
+36
+00:02:17,678 --> 00:02:21,246
+The S-plot ties each PCM to any wafer-test parameter.
+
+37
+00:02:21,266 --> 00:02:25,528
+Here, PMOS threshold against IDDQ, with the sweet window overlaid.
+
+38
+00:02:26,386 --> 00:02:30,636
+And the corner table confirms it: all seven TT wafers fall inside the
+
+39
+00:02:30,648 --> 00:02:35,386
+sweet spot, while every SS, FS, and SF wafer falls outside.
+
+40
+00:02:37,366 --> 00:02:42,371
+Inputs can be native STDF, PKL, SBDF, or CSV,
+
+41
+00:02:42,391 --> 00:02:45,571
+mapped wafer by wafer, by five spatial zones,
+
+42
+00:02:45,591 --> 00:02:47,266
+or by PCM site neighborhood.
+
+43
+00:02:48,114 --> 00:02:53,556
+Results export as CSV, PNG, and a sixteen-by-nine PowerPoint deck,
+
+44
+00:02:53,576 --> 00:02:56,539
+and the whole analysis also runs headless from the command line.
+
+45
+00:02:58,518 --> 00:03:01,148
+The result: hidden yield drivers found,
+
+46
+00:03:01,168 --> 00:03:03,330
+a clear process target with a safe window,
+
+47
+00:03:04,394 --> 00:03:06,836
+and multi-constraint trade-offs solved together,
+
+48
+00:03:06,856 --> 00:03:08,094
+for any matrix lot.
+
+49
+00:03:10,070 --> 00:03:14,038
+PCM Corner and Sweet Spot Analyzer. Find the drivers,
+
+50
+00:03:14,058 --> 00:03:15,258
+and center the process.
+
