@@ -1,0 +1,212 @@
+1
+00:00:04,150 --> 00:00:07,775
+When customer returns pile up, every CQC case comes with
+
+2
+00:00:07,788 --> 00:00:10,692
+failure-analysis coordinates: which die it was,
+
+3
+00:00:10,712 --> 00:00:12,875
+and where inside that die the defect sits.
+
+4
+00:00:13,722 --> 00:00:16,677
+The real question is whether those defects are random,
+
+5
+00:00:16,697 --> 00:00:17,997
+or share a common cause.
+
+6
+00:00:19,974 --> 00:00:23,004
+CQC Defect Map is a browser-based tool.
+
+7
+00:00:23,024 --> 00:00:27,649
+Load a CSV, TSV, or Excel defect file, and it builds every view
+
+8
+00:00:27,662 --> 00:00:30,312
+instantly, without the data ever leaving your machine.
+
+9
+00:00:31,154 --> 00:00:34,509
+Set the wafer size, die size, scribe lane,
+
+10
+00:00:34,529 --> 00:00:38,692
+and edge exclusion. In this demo, three hundred twenty-five mock defects
+
+11
+00:00:38,704 --> 00:00:41,942
+land on two hundred eighty-five dies of a twelve-inch wafer.
+
+12
+00:00:42,790 --> 00:00:46,108
+The wafer map places every defect on its physical die,
+
+13
+00:00:46,128 --> 00:00:47,503
+colored by defect count.
+
+14
+00:00:48,354 --> 00:00:52,517
+The die defect map overlays every defect from every die in one shared
+
+15
+00:00:52,529 --> 00:00:56,342
+die coordinate system, so systematic spots stand out from random
+
+16
+00:00:56,354 --> 00:00:57,004
+particles.
+
+17
+00:00:58,974 --> 00:01:01,716
+Below, a Pareto chart counts any column.
+
+18
+00:01:01,736 --> 00:01:04,779
+By defect class, Void and Particle lead,
+
+19
+00:01:04,799 --> 00:01:06,436
+at about twenty-seven percent each.
+
+20
+00:01:07,298 --> 00:01:10,178
+The trend chart counts defects per fab work week,
+
+21
+00:01:10,198 --> 00:01:11,660
+and one week clearly spikes.
+
+22
+00:01:13,622 --> 00:01:16,009
+Click the Scratch bar, and every view follows.
+
+23
+00:01:16,858 --> 00:01:20,533
+On the wafer map, the forty scratch defects form one straight line
+
+24
+00:01:20,545 --> 00:01:21,870
+across twenty-one dies,
+
+25
+00:01:22,950 --> 00:01:25,530
+and the trend shows they all come from a single week,
+
+26
+00:01:25,550 --> 00:01:29,062
+week thirty-seven, pointing to one event rather than a gradual drift.
+
+27
+00:01:29,906 --> 00:01:33,631
+Edge chips tell a different story: thirty-seven defects on thirty-four
+
+28
+00:01:33,644 --> 00:01:36,968
+dies, concentrated along the lower-left edge of the wafer.
+
+29
+00:01:38,942 --> 00:01:42,535
+Voids look random on the wafer: ninety defects scattered over
+
+30
+00:01:42,554 --> 00:01:43,542
+eighty-seven dies.
+
+31
+00:01:44,386 --> 00:01:48,116
+But on the die map, they pile up on the same spot inside the die,
+
+32
+00:01:48,136 --> 00:01:50,904
+around twelve hundred by thirty-eight hundred microns,
+
+33
+00:01:50,924 --> 00:01:54,111
+pointing to one circuit or layer rather than random particles.
+
+34
+00:01:54,966 --> 00:01:58,721
+Box-select that spot directly, and the Pareto confirms it:
+
+35
+00:01:58,741 --> 00:02:00,866
+eighty-eight percent of the defects there are voids.
+
+36
+00:02:01,730 --> 00:02:04,405
+And the trend shows the problem growing week after week.
+
+37
+00:02:06,374 --> 00:02:08,954
+Group the Pareto by test program revision,
+
+38
+00:02:08,974 --> 00:02:11,986
+and every bar splits by which program tested the part.
+
+39
+00:02:12,850 --> 00:02:16,225
+Thirty-five of the forty-eight pattern defects were called by test
+
+40
+00:02:16,238 --> 00:02:20,942
+program version one point one, and only four by version two point zero:
+
+41
+00:02:20,962 --> 00:02:23,625
+a test-program over-call, not a fab problem.
+
+42
+00:02:24,486 --> 00:02:27,773
+The trend confirms they are concentrated in the weeks when that program
+
+43
+00:02:27,786 --> 00:02:28,411
+was in use.
+
+44
+00:02:30,378 --> 00:02:33,020
+It handles real failure-analysis exports:
+
+45
+00:02:33,040 --> 00:02:38,283
+CSV, TSV, or Excel, with automatic delimiter and encoding detection,
+
+46
+00:02:38,303 --> 00:02:40,428
+including Big5 and GBK.
+
+47
+00:02:41,270 --> 00:02:45,312
+Die size and GDS origin can be calibrated from the data,
+
+48
+00:02:45,332 --> 00:02:49,158
+any plot opens in full view, and everything runs locally in the browser.
+
+49
+00:02:51,122 --> 00:02:54,652
+The result: random and systematic defects separated,
+
+50
+00:02:54,672 --> 00:02:56,135
+root causes found faster,
+
+51
+00:02:57,214 --> 00:03:01,032
+and test-program artifacts caught before they are blamed on the fab,
+
+52
+00:03:01,052 --> 00:03:03,139
+all in a browser, with nothing to install.
+
+53
+00:03:05,122 --> 00:03:08,935
+CQC Defect Map. See the pattern, and find the cause.
+
