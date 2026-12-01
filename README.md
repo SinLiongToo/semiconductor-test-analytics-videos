@@ -1,6 +1,6 @@
 # Semiconductor Test Analytics Videos
 
-Product walkthrough videos for four semiconductor test and quality tools by **Masa Tu** (Too Sin-liong).
+Product walkthrough videos for five semiconductor test and quality tools by **Masa Tu** (Too Sin-liong).
 MIT Professional Education, *No Code AI and Machine Learning: Building Data Science Solutions*, 2026.
 
 **Watch online:** https://sinliongtoo.github.io/semiconductor-test-analytics-videos/
@@ -11,6 +11,7 @@ MIT Professional Education, *No Code AI and Machine Learning: Building Data Scie
 | [ECID Outlier Analyzer](videos/ECID_Outlier_Analyzer_Promo_EN.mp4) | 3:43 | Single-die root-cause analytics: seven detection engines, MPAT & GDBN, batch RMA analysis |
 | [PCM Corner & Sweet Spot Analyzer](videos/PCM_Corner_Analyzer_Promo_EN.mp4) | 3:22 | PCM / WAT vs WT yield across corner matrix lots: key driver ranking, 1D & 2D process sweet spots, multi-constraint windows |
 | [CQC Defect Map](videos/CQC_Defect_Map_Promo_EN.mp4) | 3:15 | Browser-based wafer & die defect mapping for CQC returns, with linked Pareto & trend ([live tool](https://sinliongtoo.github.io/Cqc-defect-map/)) |
+| [Test Summary Yield, Bin Trend & SBL](videos/Test_Summary_Trend_Promo_EN.mp4) | 3:48 | Final-test & wafer-sort summaries: first vs final yield, SBL hold list, moving-limit trend alerts, root cause by tester ([live tool](https://sinliongtoo.github.io/test-summary-trend-sbl/)) |
 
 English narration with burned-in captions; separate `.srt` subtitle files are in [`videos/`](videos/).
 All screens show each tool's built-in simulated demo data.

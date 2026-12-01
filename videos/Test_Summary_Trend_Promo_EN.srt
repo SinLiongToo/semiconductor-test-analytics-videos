@@ -1,0 +1,272 @@
+1
+00:00:04,150 --> 00:00:08,618
+Every day, final test produces hundreds of lot summaries across testers,
+
+2
+00:00:08,638 --> 00:00:10,275
+load boards, and test centers.
+
+3
+00:00:11,130 --> 00:00:14,548
+The questions are always the same: which lots must be held,
+
+4
+00:00:14,567 --> 00:00:15,718
+and why is yield moving?
+
+5
+00:00:17,694 --> 00:00:22,274
+This tool turns raw test summary CSV files into one interactive page.
+
+6
+00:00:22,294 --> 00:00:24,199
+Here it has loaded the built-in sample:
+
+7
+00:00:24,219 --> 00:00:26,899
+one hundred sixty-two lots, two products,
+
+8
+00:00:26,919 --> 00:00:28,007
+and three test centers.
+
+9
+00:00:28,850 --> 00:00:31,980
+Filter by product, test center, tester,
+
+10
+00:00:32,000 --> 00:00:36,812
+load board, bin, or SBL status, and every chart and table updates
+
+11
+00:00:36,825 --> 00:00:37,262
+instantly.
+
+12
+00:00:38,110 --> 00:00:42,302
+The headline numbers: First Yield ninety-six point one eight percent,
+
+13
+00:00:42,323 --> 00:00:44,665
+Final Yield ninety-seven point eight one,
+
+14
+00:00:44,685 --> 00:00:48,465
+with retest recovering thirty-seven percent of first-pass fails.
+
+15
+00:00:48,485 --> 00:00:50,548
+Sixty-three lots are on SBL hold.
+
+16
+00:00:52,522 --> 00:00:55,627
+Yield is calculated the way test engineers count it:
+
+17
+00:00:55,647 --> 00:00:59,477
+first-pass good over input, then final yield after retest,
+
+18
+00:00:59,497 --> 00:01:01,860
+with non-retestable bins kept out of recovery.
+
+19
+00:01:02,718 --> 00:01:05,786
+The loss bars split each week into what retest recovered,
+
+20
+00:01:05,806 --> 00:01:08,998
+in green, and what is still failing, in orange.
+
+21
+00:01:09,018 --> 00:01:11,423
+In recent weeks the real loss has grown,
+
+22
+00:01:11,443 --> 00:01:13,006
+even though retest hides part of it.
+
+23
+00:01:14,970 --> 00:01:18,338
+Import your statistical bin limits, and every lot is checked against
+
+24
+00:01:18,358 --> 00:01:18,932
+every rule.
+
+25
+00:01:19,790 --> 00:01:23,645
+Hard bin five, the scan bin, is the limit broken most often:
+
+26
+00:01:23,665 --> 00:01:26,452
+thirty-eight lots, nearly a quarter of the population.
+
+27
+00:01:27,298 --> 00:01:30,215
+The hold list shows each lot with the exact violations,
+
+28
+00:01:30,235 --> 00:01:31,773
+ready to export for disposition.
+
+29
+00:01:33,742 --> 00:01:37,134
+Trend yield by lot, day, week, or month,
+
+30
+00:01:37,154 --> 00:01:39,117
+and compare by product or test center.
+
+31
+00:01:39,978 --> 00:01:42,408
+Kaohsiung is drifting down week after week,
+
+32
+00:01:42,428 --> 00:01:44,758
+to ninety-four point eight five percent,
+
+33
+00:01:44,778 --> 00:01:47,246
+close to the ninety-four point five limit,
+
+34
+00:01:47,266 --> 00:01:49,090
+while Penang and Suzhou hold steady.
+
+35
+00:01:51,054 --> 00:01:54,309
+The bin trend plots each fail bin against its SBL line.
+
+36
+00:01:54,329 --> 00:01:58,079
+Orange rings mark trend alerts, where a lot breaks away from its own
+
+37
+00:01:58,092 --> 00:01:58,904
+recent history.
+
+38
+00:01:59,762 --> 00:02:02,754
+The heatmap shows every lot and every bin at a glance,
+
+39
+00:02:02,774 --> 00:02:04,649
+with SBL breaks outlined in red.
+
+40
+00:02:06,614 --> 00:02:09,069
+Performance by tester points to the cause.
+
+41
+00:02:09,089 --> 00:02:12,156
+Tester T03 sits clearly below the others,
+
+42
+00:02:12,176 --> 00:02:14,389
+flagged as significantly below average.
+
+43
+00:02:15,250 --> 00:02:18,105
+Thirty-nine of its forty-seven lots are on hold,
+
+44
+00:02:18,125 --> 00:02:21,355
+and its retest recovery is only twenty-five percent,
+
+45
+00:02:21,375 --> 00:02:23,450
+against over forty on the other testers.
+
+46
+00:02:24,294 --> 00:02:29,007
+Its most elevated bin is HB5, the same scan bin that breaks the SBL most
+
+47
+00:02:29,019 --> 00:02:29,432
+often.
+
+48
+00:02:31,410 --> 00:02:35,023
+Trend alerts go beyond fixed limits. Each point is compared with the
+
+49
+00:02:35,035 --> 00:02:38,485
+mean of the points before it, using your own k-sigma rules.
+
+50
+00:02:39,326 --> 00:02:42,618
+Thirty-one alerts are listed by lot, with the value,
+
+51
+00:02:42,639 --> 00:02:46,689
+the moving limit, and the baseline, so drift is caught before it breaks
+
+52
+00:02:46,701 --> 00:02:47,089
+a limit.
+
+53
+00:02:49,058 --> 00:02:53,501
+The same page handles wafer sort data, with re-probe recovery and prober
+
+54
+00:02:53,521 --> 00:02:54,996
+and probe card breakdowns.
+
+55
+00:02:55,846 --> 00:02:59,434
+Grouping by wafer number shows wafer one is consistently the lowest
+
+56
+00:02:59,446 --> 00:03:03,259
+across thirty lots, a classic sign of probe-card soak or cassette
+
+57
+00:03:03,271 --> 00:03:03,771
+position.
+
+58
+00:03:05,746 --> 00:03:09,139
+It is a single HTML file that runs offline,
+
+59
+00:03:09,159 --> 00:03:12,226
+handles CSV files of several hundred megabytes,
+
+60
+00:03:12,246 --> 00:03:14,809
+and can refresh automatically from an export folder.
+
+61
+00:03:15,654 --> 00:03:18,184
+It switches between English and Chinese,
+
+62
+00:03:18,204 --> 00:03:22,242
+and between light and dark themes, and every table exports to CSV.
+
+63
+00:03:24,210 --> 00:03:28,065
+The result: the right lots on hold, the true yield picture,
+
+64
+00:03:28,085 --> 00:03:29,210
+and drift caught early,
+
+65
+00:03:30,350 --> 00:03:32,693
+with the root cause traced to a tester,
+
+66
+00:03:32,713 --> 00:03:35,575
+load board, test center, or wafer in minutes.
+
+67
+00:03:37,538 --> 00:03:40,956
+Test Summary Yield and Bin Trend. Hold the right lots,
+
+68
+00:03:40,976 --> 00:03:42,101
+and find the cause early.
+
