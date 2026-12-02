@@ -155,46 +155,106 @@ And the corner table confirms it: all seven TT wafers fall inside the
 sweet spot, while every SS, FS, and SF wafer falls outside.
 
 40
-00:02:37,366 --> 00:02:42,371
-Inputs can be native STDF, PKL, SBDF, or CSV,
+00:02:37,366 --> 00:02:39,746
+Version one point one adds tools for real,
 
 41
-00:02:42,391 --> 00:02:45,571
-mapped wafer by wafer, by five spatial zones,
+00:02:39,766 --> 00:02:43,709
+messy matrix lots. Select a suspect wafer in Table 2,
 
 42
-00:02:45,591 --> 00:02:47,266
-or by PCM site neighborhood.
+00:02:43,729 --> 00:02:45,066
+and exclude it with one click.
 
 43
-00:02:48,114 --> 00:02:53,556
-Results export as CSV, PNG, and a sixteen-by-nine PowerPoint deck,
+00:02:45,930 --> 00:02:49,335
+The wafer stays on every plot as a gray cross for audit,
 
 44
-00:02:53,576 --> 00:02:56,539
-and the whole analysis also runs headless from the command line.
+00:02:49,355 --> 00:02:52,835
+but drops out of every fit, ranking, and corner average.
 
 45
-00:02:58,518 --> 00:03:01,148
-The result: hidden yield drivers found,
+00:02:52,855 --> 00:02:56,830
+Removing this one SF outlier lifts the quadratic R-squared from zero
 
 46
-00:03:01,168 --> 00:03:03,330
-a clear process target with a safe window,
+00:02:56,842 --> 00:02:58,892
+point eight eight to zero point nine.
 
 47
-00:03:04,394 --> 00:03:06,836
-and multi-constraint trade-offs solved together,
+00:02:59,750 --> 00:03:02,992
+Corners can be auto-classified on up to four axes:
 
 48
-00:03:06,856 --> 00:03:08,094
-for any matrix lot.
+00:03:03,013 --> 00:03:07,668
+NMOS and PMOS, plus optional resistance and capacitance splits,
 
 49
-00:03:10,070 --> 00:03:14,038
-PCM Corner and Sweet Spot Analyzer. Find the drivers,
+00:03:07,688 --> 00:03:10,000
+with your own sigma thresholds and tag names.
 
 50
-00:03:14,058 --> 00:03:15,258
+00:03:10,858 --> 00:03:14,300
+Any column's role can be overridden as a PCM input,
+
+51
+00:03:14,320 --> 00:03:18,971
+a wafer-test target, or ignored, and real fab PCM specs can be imported
+
+52
+00:03:18,983 --> 00:03:20,170
+from a CSV file.
+
+53
+00:03:21,030 --> 00:03:24,930
+And the PowerPoint export now lets you choose which axis to sweep and
+
+54
+00:03:24,942 --> 00:03:28,342
+how many parameters to include, with a corner summary slide.
+
+55
+00:03:30,306 --> 00:03:35,311
+Inputs can be native STDF, PKL, SBDF, or CSV,
+
+56
+00:03:35,331 --> 00:03:38,511
+mapped wafer by wafer, by five spatial zones,
+
+57
+00:03:38,531 --> 00:03:40,206
+or by PCM site neighborhood.
+
+58
+00:03:41,054 --> 00:03:46,496
+Results export as CSV, PNG, and a sixteen-by-nine PowerPoint deck,
+
+59
+00:03:46,516 --> 00:03:49,479
+and the whole analysis also runs headless from the command line.
+
+60
+00:03:51,458 --> 00:03:54,088
+The result: hidden yield drivers found,
+
+61
+00:03:54,108 --> 00:03:56,270
+a clear process target with a safe window,
+
+62
+00:03:57,334 --> 00:03:59,776
+and multi-constraint trade-offs solved together,
+
+63
+00:03:59,796 --> 00:04:01,034
+for any matrix lot.
+
+64
+00:04:03,010 --> 00:04:06,978
+PCM Corner and Sweet Spot Analyzer. Find the drivers,
+
+65
+00:04:06,998 --> 00:04:08,198
 and center the process.
 
