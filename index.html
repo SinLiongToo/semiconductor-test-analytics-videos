@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semiconductor Test Analytics Videos</title>
-<meta name="description" content="Product videos for STDF Sanity Checker, ECID Outlier Analyzer, PCM Corner &amp; Sweet Spot Analyzer, CQC Defect Map and Test Summary Yield / Bin Trend / SBL by Masa Tu (Too Sin-liong), MIT Professional Education, No Code AI and Machine Learning: Building Data Science Solutions, 2026.">
+<meta name="description" content="Product videos for STDF Sanity Checker, ECID Outlier Analyzer, PCM Corner &amp; Sweet Spot Analyzer, CQC Defect Map, Test Summary Yield / Bin Trend / SBL and STDF v4 Parser by Masa Tu (Too Sin-liong), MIT Professional Education, No Code AI and Machine Learning: Building Data Science Solutions, 2026.">
 <meta property="og:title" content="Semiconductor Test Analytics Videos">
-<meta property="og:description" content="STDF Sanity Checker, ECID Outlier Analyzer, PCM Corner &amp; Sweet Spot Analyzer, CQC Defect Map and Test Summary Yield / Bin Trend / SBL: OLD vs NEW verification, single-die root-cause analytics, PCM-to-yield sweet spots, wafer / die defect mapping, and SBL hold &amp; yield trend monitoring.">
+<meta property="og:description" content="STDF Sanity Checker, ECID Outlier Analyzer, PCM Corner &amp; Sweet Spot Analyzer, CQC Defect Map, Test Summary Yield / Bin Trend / SBL and STDF v4 Parser: OLD vs NEW verification, single-die root-cause analytics, PCM-to-yield sweet spots, wafer / die defect mapping, SBL hold &amp; yield trend monitoring, and STDF v4 parsing.">
 <meta property="og:image" content="https://sinliongtoo.github.io/semiconductor-test-analytics-videos/videos/poster_sanity.jpg">
 <meta property="og:url" content="https://sinliongtoo.github.io/semiconductor-test-analytics-videos/">
 <meta property="og:type" content="website">
@@ -53,11 +53,11 @@
 <body>
 <main>
   <div class="eyebrow">Product Engineering · Semiconductor Test Analytics</div>
-  <h1>Five tools, one goal:<br>find what changed, and why.</h1>
+  <h1>Six tools, one goal:<br>find what changed, and why.</h1>
   <div class="rule"></div>
-  <p class="lead">Product walkthroughs of five tools for semiconductor test and quality data:
+  <p class="lead">Product walkthroughs of six tools for semiconductor test and quality data:
     automated OLD vs NEW verification of STDF data, single-die root-cause analytics for returned parts,
-    PCM-to-yield process sweet-spot analysis for corner matrix lots, wafer / die defect mapping for CQC returns, and yield, bin trend and SBL hold monitoring for test summaries.
+    PCM-to-yield process sweet-spot analysis for corner matrix lots, wafer / die defect mapping for CQC returns, yield, bin trend and SBL hold monitoring for test summaries, and a dependency-free STDF v4 parser.
     All screens use each tool's built-in demo data.</p>
   <p class="author">Created by <b>Masa Tu</b> (Too Sin-liong) · MIT Professional Education ·
     No Code AI and Machine Learning: Building Data Science Solutions · 2026</p>
@@ -165,7 +165,28 @@
     </div>
   </section>
 
-  <section class="card" id="certification">    <div class="eyebrow">Certification</div>
+  <section class="card" id="stdf-v4-parser">
+    <div class="eyebrow">Video 6 · 3:02</div>
+    <h2>STDF v4 Parser</h2>
+    <p>Raw tester binary in, clean tables out. A pure-Python, zero-dependency parser that decodes STDF v4 files,
+      including gzip-compressed and big-endian ones, and exports 21 CSV tables with correct units and limits and every result traced to its die.</p>
+    <ul class="chips">
+      <li>19 record types</li><li>Auto byte order</li><li>Reads .stdf.gz</li><li>Scaled units &amp; OPT_FLAG limits</li>
+      <li>Multi-site part tracking</li><li>21 CSV tables</li><li>Fast-scan mode</li>
+    </ul>
+    <video controls preload="metadata" playsinline poster="videos/poster_stdf.jpg">
+      <source src="videos/STDF_V4_Parser_Promo_EN.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="videos/STDF_V4_Parser_Promo_EN.mp4">Download the MP4</a>.
+    </video>
+    <div class="meta">
+      <a href="videos/STDF_V4_Parser_Promo_EN.mp4" download>Download MP4</a>
+      <a href="videos/STDF_V4_Parser_Promo_EN.srt" download>Subtitles (SRT)</a>
+      <span>English narration · captions burned in · demo uses a simulated STDF file</span>
+    </div>
+  </section>
+
+  <section class="card" id="certification">
+    <div class="eyebrow">Certification</div>
     <h2>MIT Professional Education</h2>
     <p>No Code AI and Machine Learning: Building Data Science Solutions · online program, 80 hours,
       January 17 – May 3, 2026.</p>

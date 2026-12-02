@@ -1,0 +1,192 @@
+1
+00:00:04,150 --> 00:00:06,980
+Every test cell writes its results in STDF,
+
+2
+00:00:07,000 --> 00:00:10,455
+a binary format that most tools can't read without heavy,
+
+3
+00:00:10,475 --> 00:00:11,412
+licensed software.
+
+4
+00:00:12,258 --> 00:00:16,588
+This parser turns a raw STDF version 4 file into clean,
+
+5
+00:00:16,608 --> 00:00:19,683
+structured tables, using nothing but standard Python.
+
+6
+00:00:21,654 --> 00:00:25,954
+One command reads the whole file. This demo uses a simulated wafer-sort
+
+7
+00:00:25,967 --> 00:00:29,184
+lot: two wafers, eight hundred forty-two dies,
+
+8
+00:00:29,204 --> 00:00:30,742
+probed four sites at a time.
+
+9
+00:00:31,586 --> 00:00:34,191
+It detects the byte order from the first record,
+
+10
+00:00:34,211 --> 00:00:38,336
+then decodes nineteen record types, here including six thousand seven
+
+11
+00:00:38,348 --> 00:00:40,561
+hundred thirty-six parametric results.
+
+12
+00:00:42,542 --> 00:00:45,834
+The lot header comes out first: lot, product,
+
+13
+00:00:45,854 --> 00:00:49,322
+test program, tester, temperature, stage,
+
+14
+00:00:49,342 --> 00:00:52,717
+and test mode, plus wafer IDs and wafer geometry.
+
+15
+00:00:53,578 --> 00:00:57,246
+Every die gets a part ID, X and Y coordinates,
+
+16
+00:00:57,266 --> 00:01:01,096
+and hard and soft bins, and the part counts give yield per site:
+
+17
+00:01:01,116 --> 00:01:03,258
+eighty-nine point four percent overall,
+
+18
+00:01:03,278 --> 00:01:05,653
+with site zero lowest at eighty-six point eight.
+
+19
+00:01:07,630 --> 00:01:09,898
+The limits table lists every test once,
+
+20
+00:01:09,918 --> 00:01:13,010
+with both the base unit and the scaled display unit,
+
+21
+00:01:13,030 --> 00:01:16,168
+such as volts and millivolts, or hertz and megahertz.
+
+22
+00:01:17,010 --> 00:01:20,590
+Missing limits stay empty instead of turning into fake zeros:
+
+23
+00:01:20,610 --> 00:01:24,440
+IDDQ has only an upper limit, and an infinite limit is filtered out,
+
+24
+00:01:24,460 --> 00:01:26,498
+so yield and Cpk stay correct.
+
+25
+00:01:28,470 --> 00:01:30,738
+When four sites are tested in parallel,
+
+26
+00:01:30,758 --> 00:01:34,412
+results interleave in the file. The parser tracks each site,
+
+27
+00:01:34,432 --> 00:01:36,882
+so every measurement carries its die's part ID.
+
+28
+00:01:37,730 --> 00:01:41,555
+Here, the first two dies fail the standby current limit of one hundred
+
+29
+00:01:41,568 --> 00:01:44,742
+twenty microamps, and you know exactly which dies they are.
+
+30
+00:01:46,718 --> 00:01:50,936
+With export dir, every table is written as its own CSV file:
+
+31
+00:01:50,956 --> 00:01:53,986
+setup and hardware, device results and bins,
+
+32
+00:01:54,006 --> 00:01:57,380
+test data and limits, wafer records, and the datalog.
+
+33
+00:01:58,234 --> 00:02:02,564
+Bin names from the hard- and soft-bin records are joined onto every die,
+
+34
+00:02:02,584 --> 00:02:05,209
+so a bin is always readable, not just a number.
+
+35
+00:02:06,054 --> 00:02:09,547
+From there, a wafer map is a few lines of pandas.
+
+36
+00:02:09,566 --> 00:02:13,716
+The edge ring of IDDQ fails and a scan-fail line on wafer one stand out
+
+37
+00:02:13,729 --> 00:02:14,379
+immediately.
+
+38
+00:02:16,362 --> 00:02:18,930
+It reads gzip-compressed files directly,
+
+39
+00:02:18,950 --> 00:02:21,492
+handles both little- and big-endian files,
+
+40
+00:02:21,512 --> 00:02:25,262
+and a fast-scan mode counts every record without decoding the payload.
+
+41
+00:02:27,246 --> 00:02:29,776
+On a real one hundred megabyte production file,
+
+42
+00:02:29,796 --> 00:02:32,364
+the fast-scan finishes in well under a second,
+
+43
+00:02:32,384 --> 00:02:34,521
+and a full parse in under five seconds.
+
+44
+00:02:36,498 --> 00:02:40,903
+The result: no licenses or installs, correct units and limits,
+
+45
+00:02:40,923 --> 00:02:42,436
+every result traced to its die,
+
+46
+00:02:43,574 --> 00:02:46,367
+and twenty-one clean tables, ready for yield,
+
+47
+00:02:46,387 --> 00:02:49,312
+Cpk, and wafer-map analysis in any tool.
+
+48
+00:02:51,290 --> 00:02:55,515
+STDF version 4 Parser. Raw binary in, clean tables out.
+
