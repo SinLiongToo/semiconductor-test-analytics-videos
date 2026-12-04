@@ -42,6 +42,12 @@
   .meta a:hover { text-decoration: underline; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
   .chips li { border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 13px; color: var(--muted); }
+  .tools { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; max-width: 900px; }
+  .tools li { border-left: 3px solid var(--cyan); padding: 2px 0 2px 12px; }
+  .tools a { display: block; color: var(--text); font-weight: 600; text-decoration: none; }
+  .tools a:hover { color: var(--cyan); }
+  .tools span { display: block; color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) { .tools { grid-template-columns: 1fr; } }
   footer { margin-top: 56px; color: var(--dim); font-size: 13px; }
   @media (max-width: 600px) {
     main { padding: 36px 16px 56px; }
@@ -53,12 +59,17 @@
 <body>
 <main>
   <div class="eyebrow">Product Engineering · Semiconductor Test Analytics</div>
-  <h1>Six tools, one goal:<br>find what changed, and why.</h1>
+  <h1>Find what changed, and why.</h1>
   <div class="rule"></div>
-  <p class="lead">Product walkthroughs of six tools for semiconductor test and quality data:
-    automated OLD vs NEW verification of STDF data, single-die root-cause analytics for returned parts,
-    PCM-to-yield process sweet-spot analysis for corner matrix lots, wafer / die defect mapping for CQC returns, yield, bin trend and SBL hold monitoring for test summaries, and a dependency-free STDF v4 parser.
-    All screens use each tool's built-in demo data.</p>
+  <p class="lead">Six tools for semiconductor test and quality data. All screens use built-in demo data.</p>
+  <ul class="tools">
+    <li><a href="#sanity-checker">STDF Sanity Checker</a><span>OLD vs NEW verification of STDF data</span></li>
+    <li><a href="#ecid-outlier-analyzer">ECID Outlier Analyzer</a><span>Single-die root cause for returned parts</span></li>
+    <li><a href="#pcm-corner-analyzer">PCM Corner &amp; Sweet Spot</a><span>PCM-to-yield sweet spots for corner lots</span></li>
+    <li><a href="#cqc-defect-map">CQC Defect Map</a><span>Wafer / die defect mapping for CQC returns</span></li>
+    <li><a href="#test-summary-trend">Test Summary &amp; SBL</a><span>Yield, bin trend and SBL hold monitoring</span></li>
+    <li><a href="#stdf-v4-parser">STDF v4 Parser</a><span>Dependency-free STDF v4 to CSV tables</span></li>
+  </ul>
   <p class="author">Created by <b>Masa Tu</b> (Too Sin-liong) · MIT Professional Education ·
     No Code AI and Machine Learning: Building Data Science Solutions · 2026</p>
 
