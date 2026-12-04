@@ -1,0 +1,276 @@
+1
+00:00:04,150 --> 00:00:09,300
+Hello, I'm Masa Tu, Hsin-Lung Tu, a principal product engineer based in
+
+2
+00:00:09,312 --> 00:00:10,625
+Tainan, Taiwan.
+
+3
+00:00:11,466 --> 00:00:15,008
+For more than twenty years, I have worked from RF circuit design,
+
+4
+00:00:15,028 --> 00:00:18,366
+to RF systems, to automotive radar in mass production.
+
+5
+00:00:20,334 --> 00:00:24,014
+In short: three companies, more than eight granted patents,
+
+6
+00:00:24,034 --> 00:00:25,309
+five research papers,
+
+7
+00:00:26,402 --> 00:00:30,002
+more than eighty-five races finished, and six analytics tools I built
+
+8
+00:00:30,014 --> 00:00:30,577
+myself.
+
+9
+00:00:32,558 --> 00:00:36,946
+My foundation is IC design. I hold a master's degree in electrical
+
+10
+00:00:36,958 --> 00:00:39,258
+engineering from National Central University.
+
+11
+00:00:40,114 --> 00:00:43,344
+My thesis covered wireless transceiver front ends:
+
+12
+00:00:43,364 --> 00:00:46,394
+I designed a thirty gigahertz low-noise amplifier,
+
+13
+00:00:46,414 --> 00:00:50,252
+wideband amplifiers, mixers, and VCOs in CMOS.
+
+14
+00:00:51,102 --> 00:00:53,720
+I published two journal letters as first author,
+
+15
+00:00:53,740 --> 00:00:56,064
+plus three IEEE conference papers.
+
+16
+00:00:56,906 --> 00:01:00,524
+That background still helps me today: when a product fails,
+
+17
+00:01:00,544 --> 00:01:03,069
+I can read it from the circuit, not only from the data.
+
+18
+00:01:05,030 --> 00:01:08,185
+My career covers three companies: Foxconn,
+
+19
+00:01:08,205 --> 00:01:11,372
+MStar Semiconductor, and NXP Semiconductors,
+
+20
+00:01:11,392 --> 00:01:13,068
+where I have worked for fourteen years.
+
+21
+00:01:15,050 --> 00:01:18,875
+At Foxconn, I was an RF system engineer for WiMAX modems and
+
+22
+00:01:18,888 --> 00:01:22,425
+base-station modules, from customer quotations and design to
+
+23
+00:01:22,438 --> 00:01:23,962
+certification and production.
+
+24
+00:01:24,814 --> 00:01:28,232
+My antenna designs led to more than eight granted patents.
+
+25
+00:01:28,252 --> 00:01:31,556
+My Six Sigma Green Belt project won an Excellent award,
+
+26
+00:01:31,576 --> 00:01:33,202
+and I was trained as a Black Belt.
+
+27
+00:01:35,170 --> 00:01:38,988
+At MStar, I owned Bluetooth system test and verification,
+
+28
+00:01:39,008 --> 00:01:42,175
+helped designers validate chip performance on the bench,
+
+29
+00:01:42,195 --> 00:01:45,912
+and handled customer issues on chip failures and co-existence.
+
+30
+00:01:45,932 --> 00:01:49,208
+It was my bridge from system design into semiconductor quality.
+
+31
+00:01:51,190 --> 00:01:54,977
+At NXP, I grew from advanced product engineer to principal product
+
+32
+00:01:54,990 --> 00:02:00,020
+engineer, moving from RF power, to Wi-Fi and 5G applications,
+
+33
+00:02:00,040 --> 00:02:05,352
+to seventy-seven gigahertz ADAS radar, such as the MR3003 transceiver.
+
+34
+00:02:06,210 --> 00:02:09,740
+I own products from NPI to automotive-grade mass production,
+
+35
+00:02:09,760 --> 00:02:13,077
+with matrix-lot analysis at NXP's own fabs,
+
+36
+00:02:13,098 --> 00:02:18,098
+ICN8 and ATMC, and PCM to wafer-test to final-test correlation.
+
+37
+00:02:20,070 --> 00:02:22,912
+I drive cost reduction and test-time reduction,
+
+38
+00:02:22,932 --> 00:02:25,750
+second-source package qualification with Amkor,
+
+39
+00:02:25,770 --> 00:02:29,808
+CQC support, and a Kaizen project on the MR3003.
+
+40
+00:02:30,650 --> 00:02:33,468
+I work through collaboration and early engagement.
+
+41
+00:02:33,488 --> 00:02:37,155
+In twenty sixteen, I spent five months on site in Nijmegen,
+
+42
+00:02:37,175 --> 00:02:40,488
+the Netherlands, working with the fab to fix process windows.
+
+43
+00:02:41,350 --> 00:02:44,142
+With Six Sigma methods and zero-defect screening,
+
+44
+00:02:44,162 --> 00:02:47,750
+I improved yield by fifteen percent, saved three hundred thousand
+
+45
+00:02:47,762 --> 00:02:50,700
+dollars, and held quality at three parts per million.
+
+46
+00:02:52,666 --> 00:02:56,621
+My skill set spans four areas: product and test engineering,
+
+47
+00:02:56,641 --> 00:02:59,433
+from early NPI engagement to mass production;
+
+48
+00:02:59,454 --> 00:03:02,828
+quality and operations, from lot disposition to second-source
+
+49
+00:03:02,841 --> 00:03:03,678
+qualification;
+
+50
+00:03:04,902 --> 00:03:08,732
+data and automation with Python, R, Optimal Plus,
+
+51
+00:03:08,752 --> 00:03:12,490
+and other yield-analytics platforms, and a hands-on RF and hardware
+
+52
+00:03:12,502 --> 00:03:13,177
+foundation.
+
+53
+00:03:15,138 --> 00:03:19,288
+I also build the tools I need. I have built six analytics tools for test
+
+54
+00:03:19,300 --> 00:03:23,901
+data, from STDF verification to outlier detection and yield monitoring.
+
+55
+00:03:25,878 --> 00:03:29,653
+Outside work, I am a runner. I have finished more than eighty-five
+
+56
+00:03:29,666 --> 00:03:33,316
+races, including ultra-marathons up to one hundred kilometers and
+
+57
+00:03:33,328 --> 00:03:35,478
+seventy-five kilometer mountain trails.
+
+58
+00:03:36,338 --> 00:03:39,618
+Running taught me to sign up for things I'm not sure I can finish,
+
+59
+00:03:39,638 --> 00:03:42,613
+to plan for the long term, and to keep going when it gets hard.
+
+60
+00:03:44,582 --> 00:03:47,637
+I am also a self-learner. In twenty twenty-six,
+
+61
+00:03:47,657 --> 00:03:51,850
+I completed MIT's No Code AI and Machine Learning program,
+
+62
+00:03:51,870 --> 00:03:54,095
+and I put it straight into practice in my tools.
+
+63
+00:03:54,946 --> 00:03:58,071
+The same discipline shows in nine published books and more than one
+
+64
+00:03:58,084 --> 00:03:59,359
+hundred blood donations.
+
+65
+00:04:01,342 --> 00:04:04,797
+So what I bring is ownership from NPI to mass production,
+
+66
+00:04:04,817 --> 00:04:06,955
+data-driven decisions on yield and quality,
+
+67
+00:04:08,058 --> 00:04:11,463
+a bridge between design, fab, test partners,
+
+68
+00:04:11,483 --> 00:04:13,721
+and customers, and the discipline to keep learning.
+
+69
+00:04:15,702 --> 00:04:18,602
+Thank you for your time. I look forward to talking with you.
+
