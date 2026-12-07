@@ -1,6 +1,6 @@
 # Semiconductor Test Analytics Videos
 
-Product walkthrough videos for six semiconductor test and quality tools by **Masa Tu** (Too Sin-liong).
+Product walkthrough videos for seven semiconductor test and quality tools by **Masa Tu** (Too Sin-liong).
 MIT Professional Education, *No Code AI and Machine Learning: Building Data Science Solutions*, 2026.
 
 **Watch online:** https://sinliongtoo.github.io/semiconductor-test-analytics-videos/
@@ -15,8 +15,9 @@ MIT Professional Education, *No Code AI and Machine Learning: Building Data Scie
 | [CQC Defect Map](videos/CQC_Defect_Map_Promo_EN.mp4) | 3:15 | Browser-based wafer & die defect mapping for CQC returns, with linked Pareto & trend ([live tool](https://sinliongtoo.github.io/Cqc-defect-map/)) |
 | [Test Summary Yield, Bin Trend & SBL](videos/Test_Summary_Trend_Promo_EN.mp4) | 3:48 | Final-test & wafer-sort summaries: first vs final yield, SBL hold list, moving-limit trend alerts, root cause by tester ([live tool](https://sinliongtoo.github.io/test-summary-trend-sbl/)) |
 | [STDF v4 Parser](videos/STDF_V4_Parser_Promo_EN.mp4) | 3:02 | Pure-Python, zero-dependency STDF v4 parser: 19 record types, gzip & big-endian input, scaled units & OPT_FLAG limits, multi-site part tracking, 21 CSV tables |
+| [STDF Generator](videos/STDF_Generator_Promo_EN.mp4) | 3:56 | Synthetic binary STDF V4 with ground truth per die & wafer: six use cases (wafer patterns, outliers, yield, drift, PCM), large-program sizing, expectation checks and parser validation, all from a web UI |
 
 English narration with burned-in captions; separate `.srt` subtitle files are in [`videos/`](videos/).
-All screens show each tool's built-in simulated demo data (the STDF parser video uses a generated, simulated STDF file).
+All screens show each tool's built-in simulated demo data (the STDF parser and STDF Generator videos use generated, simulated STDF files).
 
 Certificate: [MIT Professional Education, No Code AI and Machine Learning (PDF)](certificate/MIT_No_Code_AI_ML_Certificate.pdf)
