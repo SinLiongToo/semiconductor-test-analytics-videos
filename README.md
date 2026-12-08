@@ -5,7 +5,7 @@ MIT Professional Education, *No Code AI and Machine Learning: Building Data Scie
 
 **Watch online:** https://sinliongtoo.github.io/semiconductor-test-analytics-videos/
 
-**Self-introduction:** [Meet Masa Tu (Hsin-Lung Tu), Principal Product Engineer](videos/Masa_Tu_Self_Introduction_EN.mp4) (4:25): IC design background, Foxconn, MStar and NXP experience, skill set, runner and self-learner.
+**Self-introduction:** [Meet Masa Tu (Hsin-Lung Tu), Principal Product Engineer](videos/Masa_Tu_Self_Introduction_EN.mp4) (4:32): IC design background, Foxconn, MStar and NXP experience, skill set, runner and self-learner.
 
 | Video | Length | About |
 |---|---|---|
